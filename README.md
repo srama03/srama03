@@ -11,9 +11,10 @@
 - 📅 CPM/PERT schedule analysis tool with an interactive Streamlit interface
 
 🌱 **Currently exploring:**
+- Neural Cellular Automata
+- Episodic memory for artificial systems
 - Graph representation learning
 - Embedding evaluation and representation geometry
-- Similarity search and retrieval systems
 
 ---
 
